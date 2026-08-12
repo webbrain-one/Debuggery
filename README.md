@@ -1,8 +1,10 @@
+
+
 Debuggery [![Build Status](https://papermc.io/ci/buildStatus/icon?job=Debuggery)](https://papermc.io/ci/job/Debuggery) [![Codecov](https://img.shields.io/codecov/c/github/zachbr/debuggery.svg)](https://codecov.io/gh/zachbr/Debuggery)
 =========
 
 ## Building
-Debuggery requires **Java 11** to build.
+Debuggery requires **Java 11** to build and **Paper/Spigot 1.13+** to run.
 If you need a Java 8 build, check out the older releases [here](https://github.com/zachbr/Debuggery/releases/).
 
 I recommend using either the [OpenJDK reference builds] or the [AdoptOpenJDK builds].
